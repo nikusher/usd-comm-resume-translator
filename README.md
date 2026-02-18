@@ -1,7 +1,7 @@
 # USD COMM Course → Résumé Translator
 
 A free tool for University of San Diego Communication students that translates academic coursework into professional, resume-ready skill bullets tailored to six career fields.
-
+Made with the help of our course catalog by Nik Usher and coded with Claude.ai
 **Live demo:** *(add your GitHub Pages URL here after deploying)*
 
 ## What It Does
